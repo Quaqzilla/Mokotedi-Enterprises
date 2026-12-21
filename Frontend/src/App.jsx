@@ -7,18 +7,13 @@ import Work from './pages/Work/Work';
 import Contact from './pages/Contact/Contact';
 import AI from './pages/AI/AI';
 import Websites from './pages/Websites/websites';
+import Loading from './pages/Loading/Loading';
 
 const App = () => {
   return(
       <BrowserRouter basename='/'>
         <Routes>
-          <Route path='/' element={<Landing/>}/>
-          <Route path='/About-Us' element={<About/>}/>
-          <Route path='/Our-Services' element={<Services/>}/>
-          <Route path='/Our-Work' element={<Work/>}/>
-          <Route path='/Contact-Us' element={<Contact/>}/>
-          <Route path='/ChatBot' element={<AI/>}/>
-          <Route path='/webpages-offered' element={<Websites/>}/>
+          <Route path='/' element={<Loading/>}/>
         </Routes>
       </BrowserRouter>
   )
